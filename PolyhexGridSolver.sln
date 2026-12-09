@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B4799BE8-9F40-44DE-B113-EC7FABCA6660}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolyhexGridSolver", "src\PolyhexGridSolver\PolyhexGridSolver.csproj", "{AF87BCC6-61B4-40EC-87FE-157DA9AC53FE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{14A0AF2A-A1B8-4A8F-A39B-0A8E1324B859}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolyhexGridSolver.Cli", "samples\PolyhexGridSolver.Cli\PolyhexGridSolver.Cli.csproj", "{A8E4D43B-EA43-42CE-B12D-38DDDA93A86C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{FCD5DF9D-23E1-457B-BDA3-CBAB725CB758}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PolyhexGridSolver.Tests", "tests\PolyhexGridSolver.Tests\PolyhexGridSolver.Tests.csproj", "{E8444765-4E59-41A9-BB8D-DE416D39136F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF87BCC6-61B4-40EC-87FE-157DA9AC53FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF87BCC6-61B4-40EC-87FE-157DA9AC53FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF87BCC6-61B4-40EC-87FE-157DA9AC53FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF87BCC6-61B4-40EC-87FE-157DA9AC53FE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8E4D43B-EA43-42CE-B12D-38DDDA93A86C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8E4D43B-EA43-42CE-B12D-38DDDA93A86C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8E4D43B-EA43-42CE-B12D-38DDDA93A86C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8E4D43B-EA43-42CE-B12D-38DDDA93A86C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8444765-4E59-41A9-BB8D-DE416D39136F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8444765-4E59-41A9-BB8D-DE416D39136F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8444765-4E59-41A9-BB8D-DE416D39136F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8444765-4E59-41A9-BB8D-DE416D39136F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AF87BCC6-61B4-40EC-87FE-157DA9AC53FE} = {B4799BE8-9F40-44DE-B113-EC7FABCA6660}
+		{A8E4D43B-EA43-42CE-B12D-38DDDA93A86C} = {14A0AF2A-A1B8-4A8F-A39B-0A8E1324B859}
+		{E8444765-4E59-41A9-BB8D-DE416D39136F} = {FCD5DF9D-23E1-457B-BDA3-CBAB725CB758}
+	EndGlobalSection
+EndGlobal
